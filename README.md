@@ -1,7 +1,7 @@
 # GeoDraw 几何图解
 
 <p align="center">
-  <img src="docs/Gemini_Generated_Image_bpx1vrbpx1vrbpx1.jpg" width="96" alt="GeoDraw logo">
+  <img src="docs/Gemini_Generated_Image_bpx1vrbpx1vrbpx1.jpg" width="160" alt="GeoDraw logo">
 </p>
 
 <h1 align="center">GeoDraw 几何图解</h1>
